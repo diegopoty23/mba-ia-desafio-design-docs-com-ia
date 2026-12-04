@@ -10,14 +10,19 @@ O objetivo foi transformar as decisões e os requisitos discutidos na reunião e
 
 A documentação contempla os requisitos do produto, a especificação funcional, a proposta arquitetural, as decisões arquiteturais e a rastreabilidade das informações utilizadas.
 
-## 2. Ferramentas utilizadas
+## 2. Ferramentas de IA utilizadas
 
-As ferramentas utilizadas durante o desenvolvimento da atividade foram:
+A ferramenta de inteligência artificial utilizada durante a atividade foi:
 
-- **ChatGPT:** apoio à análise da transcrição, compreensão da arquitetura existente, elaboração dos documentos e revisão de consistência.
+- **ChatGPT:** apoio à análise da transcrição, compreensão da arquitetura existente, identificação de requisitos e decisões, elaboração dos documentos técnicos e revisão cruzada da documentação.
+
+As demais ferramentas foram utilizadas como apoio ao desenvolvimento e à organização da entrega:
+
 - **Git Bash:** exploração do repositório, execução de comandos Git e conferência dos arquivos.
 - **GitHub:** organização e versionamento dos documentos da atividade.
 - **Visual Studio Code:** edição e organização dos arquivos Markdown.
+
+A inteligência artificial foi utilizada como apoio à engenharia de software, com validação das informações a partir das fontes disponíveis no repositório. As decisões e os conteúdos foram revisados para evitar informações inventadas ou divergentes das fontes.
 
 A inteligência artificial foi utilizada como apoio à engenharia de software, com validação das informações a partir das fontes disponíveis no repositório.
 
@@ -103,7 +108,7 @@ Não altere o código-fonte do projeto. O escopo desta atividade é a documenta�
 
 ## 5. Iterações e ajustes realizados
 
-Durante a elaboração, foram realizadas revisões sucessivas para melhorar a qualidade e a consistência dos documentos.
+A elaboração da documentação ocorreu de forma incremental, em seis ciclos principais de produção e revisão. Em cada ciclo, os documentos foram analisados e ajustados conforme inconsistências, lacunas ou necessidades de maior detalhamento eram identificadas.
 
 Entre os principais ajustes realizados estão:
 
